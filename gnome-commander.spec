@@ -3,7 +3,7 @@
 Summary:	A Gnome filemanager similar to the Norton Commander(TM) 
 Name:		gnome-commander
 Version:	2.0.3
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		File tools
 Url:		https://www.freesoftware.fsf.org/gcmd/
