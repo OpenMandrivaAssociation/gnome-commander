@@ -54,6 +54,7 @@ support.
 %{_bindir}/gnome-commander
 %{_datadir}/applications/org.gnome.gnome-commander.desktop
 %{_mandir}/man1/*
+%{_datadir}/gnome-commander/plugins/
 %{_datadir}/glib-2.0/schemas/org.gnome.gnome-commander*
 %{_datadir}/metainfo/org.gnome.gnome-commander.metainfo.xml
 %{_iconsdir}/hicolor/scalable/apps/gnome-commander.svg
