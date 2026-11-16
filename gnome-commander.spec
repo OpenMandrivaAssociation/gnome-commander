@@ -1,4 +1,5 @@
 %define _disable_ld_no_undefined 1
+%undefine _debugsource_packages
 
 Summary:	A Gnome filemanager similar to the Norton Commander(TM) 
 Name:		gnome-commander
