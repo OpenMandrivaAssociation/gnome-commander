@@ -50,21 +50,12 @@ support.
 
 %files -f %{name}.lang
 %doc README* COPYING
-%doc %{_datadir}/doc/libgcmd-1.0/
 %{_bindir}/gnome-commander
-%{_libdir}/gnome-commander/
-%{_libdir}/libgcmd.so
-%{_libdir}/girepository-1.0/GnomeCmd-1.0.typelib
-%{_datadir}/pixmaps/*
 %{_datadir}/applications/org.gnome.gnome-commander.desktop
 %{_mandir}/man1/*
 %{_datadir}/glib-2.0/schemas/org.gnome.gnome-commander*
-%{_datadir}/gir-1.0/GnomeCmd-1.0.gir
 %{_datadir}/metainfo/org.gnome.gnome-commander.metainfo.xml
-%{_datadir}/gnome-commander/icons
-%{_iconsdir}/hicolor/scalable/apps/gnome-commander-symbolic.svg
 %{_iconsdir}/hicolor/scalable/apps/gnome-commander.svg
-%{_iconsdir}/hicolor/scalable/apps/gnome-commander-internal-viewer.svg
 
 #----------------------------------------------------------------------------
 
