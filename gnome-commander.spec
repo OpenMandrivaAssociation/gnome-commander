@@ -3,7 +3,7 @@
 
 Summary:	A Gnome filemanager similar to the Norton Commander(TM) 
 Name:		gnome-commander
-Version:	2.2.3
+Version:	2.2.4
 Release:	1
 License:	GPLv2+
 Group:		File tools
