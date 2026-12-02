@@ -4,10 +4,10 @@
 Summary:	A Gnome filemanager similar to the Norton Commander(TM) 
 Name:		gnome-commander
 Version:	2.2.4
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		File tools
-Url:		https://www.freesoftware.fsf.org/gcmd/
+Url:		https://gnome.pages.gitlab.gnome.org/gnome-commander/
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{name}-%{version}.tar.xz
 Source1:        vendor.tar.xz
 
